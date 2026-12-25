@@ -1,0 +1,17 @@
+name: OrangeRPGCore
+version: 1.0.1
+main: com.orangemc.orangerpgcore.OrangeRPGCore
+api-version: '1.21.5'
+author: OrangeMC
+description: Core RPG progression, attributes, mana and bloodline foundation for OrangeMC.
+commands:
+  rpg:
+    description: Open your OrangeMC RPG profile and menus.
+    usage: /rpg [profile|stats|skills|top|admin]
+permissions:
+  orangerpg.admin:
+    description: Manage OrangeRPGCore profiles.
+    default: op
+  orangerpg.use:
+    description: Use OrangeRPGCore commands.
+    default: true

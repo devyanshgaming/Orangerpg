@@ -1,0 +1,41 @@
+settings:
+  starting-level: 1
+  starting-xp: 0
+  starting-attribute-points: 0
+  points-per-level: 3
+  xp-base: 100
+  xp-growth: 1.20
+  autosave-seconds: 300
+  mana:
+    base-max: 100.0
+    base-regen-per-second: 4.0
+    intelligence-per-max-mana: 5.0
+    combat-regen-enabled: false
+  attributes:
+    strength-damage-per-point: 0.5
+    defense-reduction-per-point: 0.01
+    defense-reduction-cap: 0.40
+    intelligence-magic-per-point: 0.02
+    vitality-health-per-point: 1.0
+    agility-speed-per-point: 0.001
+    agility-speed-cap: 0.10
+    luck-critical-chance-per-point: 0.002
+    luck-critical-multiplier: 1.5
+    luck-critical-cap: 0.25
+  balancing:
+    pve-damage-multiplier: 1.0
+    pvp-damage-multiplier: 0.65
+    pve-defense-multiplier: 1.0
+    pvp-defense-multiplier: 0.75
+  bloodlines:
+    default: NONE
+    available:
+      - NONE
+      - DRAGON
+      - SHADOW
+      - PHOENIX
+      - THUNDER
+      - DEMON
+      - VOID
+messages:
+  prefix: '&6&lOrangeRPG &8» &r'
